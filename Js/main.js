@@ -42,6 +42,7 @@ console.log('the division with two numbers behing dot between ' + d + ' and ' + 
 
 
 divFloat = divFloat - 0.33;
+
 console.log(divFloat);
 
 
